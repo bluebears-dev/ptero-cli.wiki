@@ -1,6 +1,6 @@
 ## Extended Line algorithm
 
-The general idea is presented in [this paper](https://link.springer.com/chapter/10.1007/978-3-319-76687-4_15).
+The general idea is presented in [this paper](https://link.springer.com/chapter/10.1007/978-3-319-76687-4_15). The implementation does add up several things to the original idea, but the core concept stays the same.
 
 This method does work by encoding secret bits line-by-line into the cover text. In each pass, it does encode three bits using smaller encoders. You can say it is a combination of the so-called Random Whitespace, Line Extend, and Trailing Whitespace methods. 
 
@@ -23,8 +23,8 @@ The number of encoded bits is tied to the size of the whitespace set and is equa
 ### How does it work?
 
 So the first bit is encoded by putting double ASCII whitespace (the hex equivalent of `0x20`) between randomly selected two words in the line. The next one is embedded by using the so-called _pivot_, which determines the line length. It boils down to extending the line length above the _pivot_ when the encoder receives bit 1. The last _n-bits_ are encoded by selecting the concrete character from the used set. For example, let's assume we encode 5 bits per pass:
-* if the bits 0b00000 are received, no character is appended,
-* if the bits 0b00010 are received, the character having index equal to 1 is selected and appended at the end of the line.
+* if the bits `0b00000` are received, no character is appended,
+* if the bits `0b00010` are received, the character having an index equal to 1 is selected and appended at the end of the line.
 
 ### Security
 
