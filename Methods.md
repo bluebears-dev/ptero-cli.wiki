@@ -16,7 +16,7 @@ The capacity of this method is low in each line we can only encode 3 bits - the 
 
 As this is a kind of classic steganography method, it does work mostly by _security through obscurity_. The first thing is the usage of double whitespace in *randomly* selected words - the attacker might want to find the pattern, so it can make this method more obscure and therefore more enduring.
 
-Assuming we only have access to some limited amount of stegotext, we have to get two things - applied permutation of methods (as the order of methods may obviously be changed), and the pivot (which is some kind of a key in our steganography method). The first thing is actually not so hard as we can just brute-force it (we only have 6 possibilities) and take a look at every result. As for pivot, let's take a look at example:
+Assuming we only have access to some limited amount of stegotext, we have to get two things - applied permutation of methods (as the order of methods may obviously be changed), and the pivot (which is some kind of a key in our steganography method). The first thing is actually not so hard as we can just brute-force it (we only have 3 possibilities) and take a look at every result. As for pivot, let's take a look at example:
 ```
 As this story continues, - 24 
 I shall  have to⁦         - 15 
